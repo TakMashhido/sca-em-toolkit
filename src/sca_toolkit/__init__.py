@@ -17,4 +17,4 @@ __all__ = [
     "cpa_attack", "cpa_byte", "welch_t", "tvla_fixed_vs_random",
     "guessing_entropy", "success_rate",
 ]
-__version__ = "0.1.0"
+__version__ = "1.0.0"

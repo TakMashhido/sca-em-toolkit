@@ -1,6 +1,6 @@
 [project]
 name = "sca-em-toolkit"
-version = "0.1.0"
+version = "1.0.0"
 description = "Electromagnetic/DSO side-channel analysis toolkit: TVLA, CPA, template, deep-learning and advanced/hybrid attacks on synthetic AES traces."
 readme = "README.md"
 requires-python = ">=3.10"
