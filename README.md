@@ -62,6 +62,20 @@ uv run python scripts/make_all_figures.py figures/
 uv run python datasets/make_sample.py      # regenerate the sample dataset
 ```
 
+## Full-scale benchmark (optional GPU)
+
+`scripts/full_gpu_benchmark.py` runs every attack at realistic trace counts and finishes by training
+the PyTorch CNN to convergence for a profiled deep-learning attack with a guessing-entropy curve. The
+CNN stage uses CUDA automatically when a GPU is visible, falls back to the CPU otherwise, and is
+skipped with a note if PyTorch is not installed.
+
+```bash
+uv run python scripts/full_gpu_benchmark.py          # full run (needs the .[dev,dl] extra for the CNN)
+uv run python scripts/full_gpu_benchmark.py --quick  # smaller, for CI/smoke
+```
+
+Every stage reports PASS/FAIL and timing; the process exits non-zero if any stage fails.
+
 ## Layout
 
 ```
