@@ -11,6 +11,9 @@ FIGS = {
     "fig_cpa_vs_traces": "fig_cpa_vs_traces.png",
     "fig_guessing_entropy": "fig_guessing_entropy.png",
     "fig_masking_second_order": "fig_masking_second_order.png",
+    "fig_leakage_rounds": "fig_leakage_rounds.png",
+    "fig_dpa_diff": "fig_dpa_diff.png",
+    "fig_alignment": "fig_alignment.png",
 }
 
 
