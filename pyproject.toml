@@ -1,0 +1,33 @@
+[project]
+name = "sca-em-toolkit"
+version = "0.1.0"
+description = "Electromagnetic/DSO side-channel analysis toolkit: TVLA, CPA, template, deep-learning and advanced/hybrid attacks on synthetic AES traces."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Koustav Kumar Mondal", email = "koustav@koustavmondal.com" }]
+keywords = ["side-channel", "CPA", "DPA", "TVLA", "template-attack", "deep-learning", "AES", "hardware-security"]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "scikit-learn>=1.3",
+]
+
+[project.optional-dependencies]
+dl = ["torch>=2.0"]
+dev = ["pytest>=7.4"]
+
+[project.urls]
+Homepage = "https://github.com/TakMashhido/sca-em-toolkit"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sca_toolkit"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
